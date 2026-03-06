@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Patients List</title>
+
+<style>
+body{
+font-family: Arial;
+background:#f4f6f9;
+text-align:center;
+}
+
+table{
+margin:auto;
+margin-top:50px;
+border-collapse:collapse;
+width:60%;
+}
+
+th, td{
+padding:12px;
+border:1px solid #ddd;
+}
+
+th{
+background:#3498db;
+color:white;
+}
+
+tr:nth-child(even){
+background:#f2f2f2;
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>Patient List</h2>
+
+<table>
+
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Age</th>
+<th>Disease</th>
+<th>Action</th>
+</tr>
+
+{% for p in patients %}
+
+<tr>
+<td>{{p.id}}</td>
+<td>{{p.name}}</td>
+<td>{{p.age}}</td>
+<td>{{p.disease}}</td>
+<td><a href="/delete/{{p.id}}">Delete</a></td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br><br>
+
+<a href="/dashboard">
+<button>Back</button>
+</a>
+
+</body>
+</html>

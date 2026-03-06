@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hospital Dashboard</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#6dd5ed,#2193b0);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.dashboard-box{
+    background:white;
+    padding:40px;
+    width:420px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1{
+    color:#2c3e50;
+    margin-bottom:10px;
+}
+
+p{
+    color:#555;
+    font-size:17px;
+}
+
+button{
+    margin-top:25px;
+    padding:12px 25px;
+    border:none;
+    background:#2193b0;
+    color:white;
+    font-size:16px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#176b87;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="dashboard-box">
+
+<h1>Hospital Dashboard</h1>
+
+<p>You have successfully logged in.</p>
+
+<a href="/add_patient">
+<button>Add Patient</button>
+</a>
+
+<a href="/patients">
+<button>View Patients</button>
+</a>
+
+<a href="/logout">
+<button>Logout</button>
+</a>
+
+</div>
+
+</body>
+</html>
